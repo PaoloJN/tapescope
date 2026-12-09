@@ -1,0 +1,15 @@
+Tapescope
+Copyright Paolo Nessim
+
+engine/explorer.wasm and app/public/engine/explorer.wasm are compiled, unmodified,
+from Tiny Tapeout Explorer (https://github.com/znah/tiny_explorer) by Alexander
+Mordvintsev, licensed under the Apache License 2.0, together with the libraries it
+vendors (gdstk, Boost Software License 1.0; miniz, MIT; Clipper, Boost Software
+License 1.0).
+
+app/src/engine/renderer.ts and app/src/engine/worker.ts adapt the camera maths,
+shading and simulation pacing of that project's web/circuit_viewer.js and
+web/gds_worker.js (Apache License 2.0).
+
+Project listings and layout renders shown in the app come from Tiny Tapeout
+(https://tinytapeout.com).

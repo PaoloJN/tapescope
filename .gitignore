@@ -1,0 +1,10 @@
+.wasm-build/
+vendor/tiny_explorer/
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel
+.DS_Store
