@@ -25,6 +25,7 @@ import { useStore } from '@/state/store';
 type Loadable<T> = { state: 'loading' } | { state: 'error'; message: string } | { state: 'ready'; data: T };
 
 const MAX_RESULTS = 150;
+const number = new Intl.NumberFormat('en');
 
 const message = (error: unknown) => (error instanceof Error ? error.message : String(error));
 
@@ -137,6 +138,17 @@ export default function Directory() {
               Every design here was made by a hobbyist or student and manufactured through Tiny Tapeout. Open one to
               see its layers, follow its wires, and simulate its actual transistors in your browser.
             </p>
+            <ul className="text-muted-foreground mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+              {[
+                [shuttles.state === 'ready' ? number.format(shuttles.data.reduce((sum, s) => sum + s.projects, 0)) : '…', 'chips to open'],
+                [shuttles.state === 'ready' ? String(shuttles.data.length) : '…', 'manufacturing runs'],
+                ['0', 'installs, it all runs in this tab'],
+              ].map(([figure, label]) => (
+                <li key={label}>
+                  <span className="text-foreground font-medium tabular-nums">{figure}</span> {label}
+                </li>
+              ))}
+            </ul>
           </div>
           <div>
             <input
