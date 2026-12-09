@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/media/landing.webp" alt="The Tapescope landing page: a chip running live on the left, and the picture it is drawing on a VGA screen on the right" width="820">
+  <img src="docs/media/cells-3d.webp" alt="3D view of a chip with every flip-flop highlighted in pink" width="820">
 </p>
 
 ---
@@ -43,11 +43,11 @@ machine.
 ## See it work
 
 <p align="center">
-  <img src="docs/media/cells-3d.webp" alt="3D view of a chip with every flip-flop highlighted in pink" width="820">
+  <img src="docs/media/landing.webp" alt="The Tapescope landing page: a chip running live on the left, and the picture it is drawing on a VGA screen on the right" width="820">
 </p>
 
 <p align="center">
-  <sub>A 12,831-transistor chip tilted into 3D, with all 354 of its flip-flops highlighted from the Cells tab.</sub>
+  <sub>The landing page: a chip running live on the left, and the picture it is drawing on its screen on the right.</sub>
 </p>
 
 ## How it works
