@@ -40,15 +40,6 @@ Nothing is faked and nothing runs on a server. The layout is downloaded
 straight from Tiny Tapeout, and the extraction and simulation happen on your
 machine.
 
-## See it work
-
-<p align="center">
-  <img src="docs/media/landing.webp" alt="The Tapescope landing page: a chip running live on the left, and the picture it is drawing on a VGA screen on the right" width="820">
-</p>
-
-<p align="center">
-  <sub>The landing page: a chip running live on the left, and the picture it is drawing on its screen on the right.</sub>
-</p>
 
 ## How it works
 
